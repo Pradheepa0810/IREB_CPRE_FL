@@ -77,3 +77,7 @@ The preview illustrations are local SVG files so the documentation stays portabl
 The [MIT License](LICENSE) is a permissive software license: for material it covers, it generally allows people to use, copy, modify, redistribute, and sell copies, provided the copyright and permission notice is retained. It also provides the software “as is,” without warranty. Read [LICENSE](LICENSE) for the full terms.
 
 The MIT notice applies only to original software or documentation the named contributor is entitled to license. It does **not** grant rights to third-party material. I do not claim ownership of IREB/CPRE names or marks, syllabus material, imported questions, translations, or other source content; their respective owners retain their rights. This is an independent study aid and is not presented as an official IREB product or endorsement. Check the original sources' terms and obtain any needed permission before redistributing their content. If the named contributor does not hold rights to the original code, the MIT notice should be corrected by the appropriate rights holder.
+
+## Author
+
+Pradheepa Ramasundaram [LinkedIn](https://www.linkedin.com/in/pradheepa-ramasundaram/)
